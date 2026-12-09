@@ -1,0 +1,11 @@
+model: gpt-4o
+== 01_company_overview: 10 entities, 5 relationships, 0 from synonyms, 0 flipped
+  rejected by type rules: (Navigation team)-[:REPORTS_TO]->(Vikram Shah)  [Team -> Person]
+  rejected by type rules: (Perception team)-[:REPORTS_TO]->(Vikram Shah)  [Team -> Person]
+  rejected by type rules: (Cloud Platform team)-[:REPORTS_TO]->(Vikram Shah)  [Team -> Person]
+== 02_teams: 17 entities, 15 relationships, 0 from synonyms, 1 flipped
+== 03_projects: 13 entities, 13 relationships, 0 from synonyms, 3 flipped
+  dropped relation names: TRAINS
+== 04_people: 21 entities, 21 relationships, 0 from synonyms, 0 flipped
+  rejected by type rules: (Karthik Iyer)-[:MEMBER_OF]->(Lumora Robotics)  [Person -> Company]
+== 05_incidents: 14 entities, 14 relationships, 0 from synonyms, 0 flipped

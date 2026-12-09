@@ -1,0 +1,330 @@
+{
+  "_comment": "Hand-labeled facts from data/docs. Used by src/evaluate.py to measure extraction quality. Review against the documents before trusting.",
+  "relationships": [
+    {
+      "source": "Lumora Robotics",
+      "relation": "LOCATED_IN",
+      "target": "Kochi"
+    },
+    {
+      "source": "Lumora Robotics",
+      "relation": "LOCATED_IN",
+      "target": "Pune"
+    },
+    {
+      "source": "Lumora Robotics",
+      "relation": "BUILDS",
+      "target": "Kera"
+    },
+    {
+      "source": "Lumora Robotics",
+      "relation": "BUILDS",
+      "target": "Nira"
+    },
+    {
+      "source": "Vikram Shah",
+      "relation": "REPORTS_TO",
+      "target": "Meera Pillai"
+    },
+    {
+      "source": "Anita Menon",
+      "relation": "REPORTS_TO",
+      "target": "Vikram Shah"
+    },
+    {
+      "source": "Rohan Das",
+      "relation": "REPORTS_TO",
+      "target": "Vikram Shah"
+    },
+    {
+      "source": "Priya Nair",
+      "relation": "REPORTS_TO",
+      "target": "Vikram Shah"
+    },
+    {
+      "source": "Anita Menon",
+      "relation": "LEADS",
+      "target": "Navigation team"
+    },
+    {
+      "source": "Navigation team",
+      "relation": "LOCATED_IN",
+      "target": "Kochi"
+    },
+    {
+      "source": "Karthik Iyer",
+      "relation": "MEMBER_OF",
+      "target": "Navigation team"
+    },
+    {
+      "source": "Divya Raman",
+      "relation": "MEMBER_OF",
+      "target": "Navigation team"
+    },
+    {
+      "source": "Rohan Das",
+      "relation": "LEADS",
+      "target": "Perception team"
+    },
+    {
+      "source": "Perception team",
+      "relation": "LOCATED_IN",
+      "target": "Pune"
+    },
+    {
+      "source": "Sneha Kulkarni",
+      "relation": "MEMBER_OF",
+      "target": "Perception team"
+    },
+    {
+      "source": "Priya Nair",
+      "relation": "LEADS",
+      "target": "Cloud Platform team"
+    },
+    {
+      "source": "Cloud Platform team",
+      "relation": "LOCATED_IN",
+      "target": "Kochi"
+    },
+    {
+      "source": "Cloud Platform team",
+      "relation": "RUNS",
+      "target": "Fleet Hub"
+    },
+    {
+      "source": "Arjun Verma",
+      "relation": "MEMBER_OF",
+      "target": "Cloud Platform team"
+    },
+    {
+      "source": "Anita Menon",
+      "relation": "LEADS",
+      "target": "Project Kera-2"
+    },
+    {
+      "source": "Project Kera-2",
+      "relation": "DEPENDS_ON",
+      "target": "obstacle detection model"
+    },
+    {
+      "source": "Perception team",
+      "relation": "BUILDS",
+      "target": "obstacle detection model"
+    },
+    {
+      "source": "Project Kera-2",
+      "relation": "SENDS_DATA_TO",
+      "target": "Fleet Hub"
+    },
+    {
+      "source": "Rohan Das",
+      "relation": "LEADS",
+      "target": "Project Nira-Vision"
+    },
+    {
+      "source": "Project Nira-Vision",
+      "relation": "USES",
+      "target": "OpenCV"
+    },
+    {
+      "source": "Project Nira-Vision",
+      "relation": "SENDS_DATA_TO",
+      "target": "Fleet Hub"
+    },
+    {
+      "source": "Cloud Platform team",
+      "relation": "OWNS",
+      "target": "Fleet Hub"
+    },
+    {
+      "source": "Project Kera-2",
+      "relation": "DEPENDS_ON",
+      "target": "Fleet Hub"
+    },
+    {
+      "source": "Project Nira-Vision",
+      "relation": "DEPENDS_ON",
+      "target": "Fleet Hub"
+    },
+    {
+      "source": "Anita Menon",
+      "relation": "MENTORS",
+      "target": "Karthik Iyer"
+    },
+    {
+      "source": "Karthik Iyer",
+      "relation": "JOINED",
+      "target": "Lumora Robotics"
+    },
+    {
+      "source": "Karthik Iyer",
+      "relation": "WORKS_ON",
+      "target": "Project Kera-2"
+    },
+    {
+      "source": "Sneha Kulkarni",
+      "relation": "WORKS_ON",
+      "target": "Project Nira-Vision"
+    },
+    {
+      "source": "Sneha Kulkarni",
+      "relation": "WORKS_ON",
+      "target": "obstacle detection model"
+    },
+    {
+      "source": "Arjun Verma",
+      "relation": "MAINTAINS",
+      "target": "Fleet Hub database"
+    },
+    {
+      "source": "Anita Menon",
+      "relation": "HAS_SKILL",
+      "target": "C++"
+    },
+    {
+      "source": "Anita Menon",
+      "relation": "HAS_SKILL",
+      "target": "ROS"
+    },
+    {
+      "source": "Anita Menon",
+      "relation": "HAS_SKILL",
+      "target": "path planning"
+    },
+    {
+      "source": "Karthik Iyer",
+      "relation": "HAS_SKILL",
+      "target": "C++"
+    },
+    {
+      "source": "Karthik Iyer",
+      "relation": "HAS_SKILL",
+      "target": "Python"
+    },
+    {
+      "source": "Sneha Kulkarni",
+      "relation": "HAS_SKILL",
+      "target": "Python"
+    },
+    {
+      "source": "Sneha Kulkarni",
+      "relation": "HAS_SKILL",
+      "target": "PyTorch"
+    },
+    {
+      "source": "Sneha Kulkarni",
+      "relation": "HAS_SKILL",
+      "target": "OpenCV"
+    },
+    {
+      "source": "Arjun Verma",
+      "relation": "HAS_SKILL",
+      "target": "Go"
+    },
+    {
+      "source": "Arjun Verma",
+      "relation": "HAS_SKILL",
+      "target": "PostgreSQL"
+    },
+    {
+      "source": "Arjun Verma",
+      "relation": "HAS_SKILL",
+      "target": "Kubernetes"
+    },
+    {
+      "source": "Arjun Verma",
+      "relation": "CAUSED",
+      "target": "INC-101"
+    },
+    {
+      "source": "INC-101",
+      "relation": "AFFECTED",
+      "target": "Fleet Hub"
+    },
+    {
+      "source": "INC-101",
+      "relation": "AFFECTED",
+      "target": "Project Kera-2"
+    },
+    {
+      "source": "INC-101",
+      "relation": "AFFECTED",
+      "target": "Navigation team"
+    },
+    {
+      "source": "Priya Nair",
+      "relation": "RESOLVED",
+      "target": "INC-101"
+    },
+    {
+      "source": "Karthik Iyer",
+      "relation": "RESOLVED",
+      "target": "INC-101"
+    },
+    {
+      "source": "INC-102",
+      "relation": "AFFECTED",
+      "target": "obstacle detection model"
+    },
+    {
+      "source": "Sneha Kulkarni",
+      "relation": "DETECTED",
+      "target": "INC-102"
+    },
+    {
+      "source": "Perception team",
+      "relation": "RETRAINED",
+      "target": "obstacle detection model"
+    },
+    {
+      "source": "Rohan Das",
+      "relation": "APPROVED",
+      "target": "obstacle detection model"
+    },
+    {
+      "source": "Cloud Platform team",
+      "relation": "DECIDED",
+      "target": "database migration review rule"
+    },
+    {
+      "source": "Priya Nair",
+      "relation": "OWNS",
+      "target": "database migration review rule"
+    },
+    {
+      "source": "database migration review rule",
+      "relation": "CREATED_AFTER",
+      "target": "INC-101"
+    },
+    {
+      "source": "Project Kera-2",
+      "relation": "USES",
+      "target": "LiDAR sensors"
+    },
+    {
+      "source": "Skyline Sensors",
+      "relation": "SUPPLIES",
+      "target": "LiDAR sensors"
+    },
+    {
+      "source": "Sneha Kulkarni",
+      "relation": "USES",
+      "target": "PyTorch"
+    },
+    {
+      "source": "INC-102",
+      "relation": "AFFECTED",
+      "target": "Project Kera-2"
+    },
+    {
+      "source": "Navigation team",
+      "relation": "BUILDS",
+      "target": "path planning software"
+    },
+    {
+      "source": "Perception team",
+      "relation": "BUILDS",
+      "target": "computer vision models"
+    }
+  ]
+}
